@@ -9,8 +9,10 @@ Fire, smoke, explosions, hits, magic, weather, water and sky. Play them live, co
 your game, or export a sprite sheet for any engine. Plus a Claude Code skill that makes new ones
 the way an effects artist would: draft, render, look, refine.
 
-Made by [Tyrbo](https://tyrbo.ai), where you make a mobile game by talking to an AI. These effects
-come from Tyrbo's [free game asset library](https://tyrbo.ai/free-game-assets).
+Made by [Tyrbo](https://tyrbo.ai), where you make a mobile game by talking to an AI. Need
+characters to go with the effects? Tyrbo's [asset generator](https://tyrbo.ai/asset-generator)
+draws a game's whole cast in one look and animates each of them. These effects come from Tyrbo's
+[free game asset library](https://tyrbo.ai/free-game-assets).
 
 **[Open the gallery](https://tyrboai.github.io/threefx/)** · [catalog](docs/CATALOG.md) ·
 [use one](#use-one) · [export](#export) · [make your own](#make-your-own) ·

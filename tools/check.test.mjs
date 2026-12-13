@@ -3,7 +3,7 @@ import { test } from 'node:test';
 
 import { effectProblems, folderProblems, sheetProblems, stageProblems } from './check.mjs';
 
-const NOTICE = '/** Copyright (c) 2026 Tyrbo. MIT license: this notice stays with the file. */\n';
+const NOTICE = '/** Copyright (c) 2026 TyrboAI. MIT license: this notice stays with the file. */\n';
 
 test('an effect that imports only three passes', () => {
   const source = `${NOTICE}import {\n  Color,\n  Mesh,\n} from 'three';\nexport function createGlow() {}\n`;

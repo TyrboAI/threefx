@@ -9,7 +9,7 @@
  * GPU and allocates nothing. `sun` says where the sun is and its colour, for a light to match.
  *
  * From threefx (https://github.com/TyrboAI/threefx), made by Tyrbo (https://tyrbo.ai).
- * Copyright (c) 2026 Tyrbo. MIT license: this notice stays with the file.
+ * Copyright (c) 2026 TyrboAI. MIT license: this notice stays with the file.
  */
 import {
   BackSide,

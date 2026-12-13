@@ -58,8 +58,7 @@ fire.object.position.set(2, 0, -1);
 fire.update(dt);
 ```
 
-Or install the lot with `npm i github:TyrboAI/threefx` and import
-`threefx/effects/fire`. Every effect has the same shape: `create…(scene, options)` gives back an
+Or install the lot with `npm i threefx` and import `threefx/effects/fire`, typed for TypeScript. Every effect has the same shape: `create…(scene, options)` gives back an
 `object` to place, `update(dt)` to call each frame and `dispose()`; a burst (an explosion, a hit)
 is a pool you set off as often as you like. They are built for phones: particles move on the GPU,
 most effects are one draw call, and a frame allocates nothing.
@@ -124,7 +123,7 @@ npm run gallery
 ```
 
 runs the gallery on your laptop with your effects in it, and `npm run check` is the gate: every
-effect imports only `three`, every look plays in a real browser at night, by day and alone with no
+effect imports only `three` and typechecks from its JSDoc, every look plays in a real browser at night, by day and alone with no
 error, and the catalog is up to date. [docs/AUTHORING.md](docs/AUTHORING.md) has the contract and
 the bar an effect is held to; [CONTRIBUTING.md](CONTRIBUTING.md) says how to send one.
 

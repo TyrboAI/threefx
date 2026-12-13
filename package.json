@@ -2,20 +2,44 @@
   "name": "threefx",
   "version": "0.1.0",
   "description": "Game effects for three.js as code: one file each, a live gallery, sprite sheet and video export, and a Claude Code skill to make your own.",
+  "keywords": [
+    "three",
+    "threejs",
+    "vfx",
+    "effects",
+    "particles",
+    "shader",
+    "game",
+    "gamedev",
+    "fire",
+    "smoke",
+    "explosion",
+    "water"
+  ],
   "type": "module",
   "license": "MIT",
   "homepage": "https://tyrbo.ai",
   "repository": "github:TyrboAI/threefx",
+  "bugs": "https://github.com/TyrboAI/threefx/issues",
   "engines": {
     "node": ">=20"
   },
+  "sideEffects": false,
   "exports": {
-    "./effects/*": "./effects/*.js"
+    "./effects/*": {
+      "types": "./types/*.d.ts",
+      "default": "./effects/*.js"
+    }
   },
   "files": [
-    "effects",
+    "effects/*.js",
+    "effects/*.md",
+    "types",
     "LICENSE"
   ],
+  "publishConfig": {
+    "access": "public"
+  },
   "scripts": {
     "gallery": "node tools/serve.mjs",
     "export": "node tools/export.mjs",
@@ -25,14 +49,18 @@
     "site": "node tools/site.mjs",
     "format": "prettier --write .",
     "test": "node --test",
-    "check": "prettier --check . && node tools/check.mjs"
+    "check": "prettier --check . && npm run types && node tools/check.mjs",
+    "types": "tsc -p tsconfig.types.json",
+    "prepack": "npm run types"
   },
   "peerDependencies": {
     "three": ">=0.170.0"
   },
   "devDependencies": {
+    "@types/three": "0.186.0",
     "playwright": "1.63.0",
+    "prettier": "3.9.6",
     "three": "0.186.0",
-    "prettier": "3.9.6"
+    "typescript": "6.0.3"
   }
 }

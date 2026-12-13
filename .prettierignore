@@ -3,3 +3,4 @@ _site/
 out/
 sheets/
 package-lock.json
+types

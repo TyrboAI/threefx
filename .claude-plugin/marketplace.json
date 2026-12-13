@@ -1,0 +1,17 @@
+{
+  "name": "threefx",
+  "description": "threefx by Tyrbo: game effects for three.js as code.",
+  "owner": {
+    "name": "Tyrbo",
+    "url": "https://tyrbo.ai"
+  },
+  "plugins": [
+    {
+      "name": "threefx",
+      "source": "./",
+      "description": "A skill for three.js game effects: add, tune and export the library's effects, or draft, render, look at and refine new ones.",
+      "category": "gamedev",
+      "tags": ["threejs", "vfx", "particles", "sprite-sheet", "gamedev"]
+    }
+  ]
+}

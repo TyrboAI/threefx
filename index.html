@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>threefx: game effects for three.js, one file each</title>
+    <meta
+      name="description"
+      content="Free game effects for three.js as code: fire, smoke, explosions, hits, magic, weather, water and sky. Play each live, copy one file into your game, or export a sprite sheet for any engine. Made by Tyrbo." />
+    <meta property="og:title" content="threefx: game effects for three.js, one file each" />
+    <meta
+      property="og:description"
+      content="Play each effect live, copy one file into your game, or export a sprite sheet for any engine." />
+    <meta property="og:image" content="https://tyrboai.github.io/threefx/docs/montage.gif" />
+    <meta name="theme-color" content="#0b0d14" />
+    <link
+      rel="icon"
+      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%230b0d14'/%3E%3Cpath d='M16 4c1 6 7 8 7 15a7 7 0 0 1-14 0c0-3 1-5 3-7 0 3 1 4 2 4 0-5 1-8 2-12z' fill='%23ff8a2a'/%3E%3C/svg%3E" />
+    <link rel="stylesheet" href="./gallery/gallery.css" />
+    <script type="importmap">
+      { "imports": { "three": "./vendor/three.module.js", "three/addons/": "./vendor/addons/" } }
+    </script>
+  </head>
+  <body>
+    <header class="top">
+      <div class="brand">
+        <h1>threefx</h1>
+        <p id="count">Game effects for three.js, one file each.</p>
+      </div>
+      <nav>
+        <a href="https://github.com/TyrboAI/threefx">GitHub</a>
+        <a href="https://github.com/TyrboAI/threefx/blob/main/docs/CATALOG.md">Catalog</a>
+        <a class="tyrbo" href="https://tyrbo.ai">Made by Tyrbo</a>
+      </nav>
+    </header>
+
+    <main>
+      <div class="filters">
+        <input id="search" type="search" placeholder="Search effects" aria-label="Search effects" />
+        <div id="tags" class="tags" role="group" aria-label="Filter by tag"></div>
+      </div>
+      <ul id="grid" class="grid"></ul>
+      <p id="none" class="none" hidden>No effect matches. Clear the search to see them all.</p>
+    </main>
+
+    <footer class="foot">
+      <p>
+        threefx is free and open source under the MIT license.
+        <a href="https://github.com/TyrboAI/threefx/blob/main/CONTRIBUTING.md">Add an effect</a>, or
+        make one with the
+        <a href="https://github.com/TyrboAI/threefx#make-your-own">Claude Code skill</a>.
+      </p>
+      <p>
+        Made by <a href="https://tyrbo.ai">Tyrbo</a>, where you make a mobile game by talking to an
+        AI. More free packs in the
+        <a href="https://tyrbo.ai/free-game-assets">free game asset library</a>.
+      </p>
+    </footer>
+
+    <dialog id="detail" class="detail" aria-labelledby="detail-title">
+      <div class="stagebox">
+        <canvas
+          id="live"
+          aria-label="The effect, live. Drag to turn it, tap to play with it."></canvas>
+      </div>
+      <div class="panel">
+        <div class="head">
+          <h2 id="detail-title" tabindex="-1" autofocus></h2>
+          <a class="close" href="#" aria-label="Close">Close</a>
+        </div>
+        <p id="blurb"></p>
+        <div id="looks" class="row" role="group" aria-label="Look"></div>
+        <div class="row" role="group" aria-label="Scene">
+          <button data-scene="dark">Night</button>
+          <button data-scene="light">Day</button>
+          <button data-scene="clear">Alone</button>
+        </div>
+
+        <h3>Use it</h3>
+        <pre><code id="use"></code></pre>
+        <div class="row">
+          <button id="copy">Copy</button>
+          <a id="source" class="button">The file</a>
+          <a id="options" class="button">Its options</a>
+        </div>
+
+        <h3>Export it</h3>
+        <div class="row">
+          <label
+            >Frame
+            <select id="size"></select
+          ></label>
+          <label
+            >Frames a second
+            <select id="fps"></select
+          ></label>
+        </div>
+        <div class="row">
+          <button id="sheet">Sprite sheet</button>
+          <button id="still">Still</button>
+          <button id="clip">Clip</button>
+        </div>
+        <p id="said" class="said" role="status"></p>
+        <div id="made" class="made" hidden>
+          <canvas id="flip" aria-label="The sprite sheet, playing"></canvas>
+          <div class="row">
+            <a id="sheet-png" class="button">Download PNG</a>
+            <a id="sheet-json" class="button">Download JSON</a>
+          </div>
+        </div>
+        <p class="pitch">
+          Want the whole game, not one effect? <a href="https://tyrbo.ai">Tyrbo</a> makes a mobile
+          game from what you say.
+        </p>
+      </div>
+    </dialog>
+
+    <script type="module" src="./gallery/gallery.js"></script>
+  </body>
+</html>

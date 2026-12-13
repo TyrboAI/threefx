@@ -1,0 +1,38 @@
+{
+  "name": "threefx",
+  "version": "0.1.0",
+  "description": "Game effects for three.js as code: one file each, a live gallery, sprite sheet and video export, and a Claude Code skill to make your own.",
+  "type": "module",
+  "license": "MIT",
+  "homepage": "https://tyrbo.ai",
+  "repository": "github:TyrboAI/threefx",
+  "engines": {
+    "node": ">=20"
+  },
+  "exports": {
+    "./effects/*": "./effects/*.js"
+  },
+  "files": [
+    "effects",
+    "LICENSE"
+  ],
+  "scripts": {
+    "gallery": "node tools/serve.mjs",
+    "export": "node tools/export.mjs",
+    "look": "node tools/look.mjs",
+    "sheets": "node tools/export.mjs --all --sheet --size 128 --out sheets",
+    "docs": "node tools/catalog.mjs",
+    "site": "node tools/site.mjs",
+    "format": "prettier --write .",
+    "test": "node --test",
+    "check": "prettier --check . && node tools/check.mjs"
+  },
+  "peerDependencies": {
+    "three": ">=0.170.0"
+  },
+  "devDependencies": {
+    "playwright": "1.63.0",
+    "three": "0.186.0",
+    "prettier": "3.9.6"
+  }
+}

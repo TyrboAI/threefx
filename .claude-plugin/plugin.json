@@ -1,0 +1,26 @@
+{
+  "name": "threefx",
+  "displayName": "threefx",
+  "version": "0.1.0",
+  "description": "Game effects for three.js as code: a library of ready-made effects, sprite sheet export for any engine, and a skill that makes new effects by drafting, rendering, looking and refining.",
+  "author": {
+    "name": "Tyrbo",
+    "url": "https://tyrbo.ai"
+  },
+  "homepage": "https://tyrboai.github.io/threefx/",
+  "repository": "https://github.com/TyrboAI/threefx",
+  "license": "MIT",
+  "keywords": [
+    "threejs",
+    "vfx",
+    "effects",
+    "particles",
+    "shader",
+    "sprite-sheet",
+    "gamedev",
+    "webgl",
+    "godot",
+    "unity",
+    "phaser"
+  ]
+}
